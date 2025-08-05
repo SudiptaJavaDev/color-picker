@@ -1,0 +1,42 @@
+* {
+ 
+  margin: 0;
+  padding: 0;
+}
+.App {
+  text-align: center;
+  background-color: #282c34;
+  min-height: 100vh;
+  color: white;
+  justify-content: center;
+  padding-top: 50px;
+ 
+}
+
+.color-box {
+  width: 50px;
+  height: 50px;
+  display: inline-block;
+  margin: 5px;
+  border: 1px solid #ccc;
+  cursor: pointer;
+}
+
+.color-pallet {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 20px;
+}
+
+
+.custom-color-picker input {
+  margin-top: 20px;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+}
+
+.custom-color-picker input:hover {
+  border: 2px solid #61dafb;
+}
